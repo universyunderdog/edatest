@@ -1,0 +1,203 @@
+{
+  "requirement": "设计一个单片机电路：GPIO驱动LED放大电路，同时连接一个0.96寸4针I2C OLED。",
+  "title": "Auto-Planned-Schematic",
+  "blocks": [
+    "mcu-core",
+    "oled-i2c",
+    "gpio-led-amplifier"
+  ],
+  "components": [
+    {
+      "ref": "VCC1",
+      "type": "power_vcc",
+      "value": "VCC",
+      "role": "power_rail"
+    },
+    {
+      "ref": "GND1",
+      "type": "power_gnd",
+      "value": "GND",
+      "role": "power_rail"
+    },
+    {
+      "ref": "U1",
+      "type": "mcu_stm32f103c8t6",
+      "value": "STM32F103C8T6",
+      "role": "mcu"
+    },
+    {
+      "ref": "OLED1",
+      "type": "oled_0p96_4p",
+      "value": "OLED",
+      "role": "display_oled"
+    },
+    {
+      "ref": "Q1",
+      "type": "bjt_npn",
+      "value": "",
+      "role": "led_driver"
+    },
+    {
+      "ref": "R_BASE",
+      "type": "resistor",
+      "value": "4.7K",
+      "role": "base_limit"
+    },
+    {
+      "ref": "R_BLEED",
+      "type": "resistor",
+      "value": "100K",
+      "role": "base_pulldown"
+    },
+    {
+      "ref": "R_LED",
+      "type": "resistor",
+      "value": "240R",
+      "role": "led_limit"
+    },
+    {
+      "ref": "LED_PWR",
+      "type": "led",
+      "value": "",
+      "role": "power_led"
+    }
+  ],
+  "nets": [
+    {
+      "name": "VCC",
+      "connections": [
+        {
+          "ref": "VCC1",
+          "pin": "1"
+        },
+        {
+          "ref": "OLED1",
+          "pin": "2"
+        },
+        {
+          "ref": "R_LED",
+          "pin": "1"
+        },
+        {
+          "ref": "U1",
+          "pin": "24"
+        }
+      ]
+    },
+    {
+      "name": "GND",
+      "connections": [
+        {
+          "ref": "GND1",
+          "pin": "1"
+        },
+        {
+          "ref": "OLED1",
+          "pin": "1"
+        },
+        {
+          "ref": "Q1",
+          "pin": "E"
+        },
+        {
+          "ref": "R_BLEED",
+          "pin": "1"
+        },
+        {
+          "ref": "U1",
+          "pin": "23"
+        }
+      ]
+    },
+    {
+      "name": "I2C_SCL",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "42"
+        },
+        {
+          "ref": "OLED1",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "name": "I2C_SDA",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "43"
+        },
+        {
+          "ref": "OLED1",
+          "pin": "4"
+        }
+      ]
+    },
+    {
+      "name": "GPIO_LED",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "18"
+        },
+        {
+          "ref": "R_BASE",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "N_BASE",
+      "connections": [
+        {
+          "ref": "R_BASE",
+          "pin": "2"
+        },
+        {
+          "ref": "Q1",
+          "pin": "B"
+        },
+        {
+          "ref": "R_BLEED",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "N_LED_DRV",
+      "connections": [
+        {
+          "ref": "R_LED",
+          "pin": "2"
+        },
+        {
+          "ref": "LED_PWR",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "N_COLLECTOR",
+      "connections": [
+        {
+          "ref": "LED_PWR",
+          "pin": "1"
+        },
+        {
+          "ref": "Q1",
+          "pin": "C"
+        }
+      ]
+    }
+  ],
+  "assumptions": [
+    "Deterministic rule parser used. No external LLM call.",
+    "MCU core is added. Peripheral nets must be explicitly requested.",
+    "Assumed OLED-4P pin map: 1=GND, 2=VCC, 3=SCL, 4=SDA.",
+    "LED driver uses NPN low-side switch; GPIO drives base through R_BASE.",
+    "MCU power is auto-connected using one representative VDD/VSS pin pair."
+  ],
+  "planner": "rule_based"
+}

@@ -1,0 +1,159 @@
+{
+  "types": {
+    "resistor": {
+      "device_uuid": "749c80bdc78545a18163c01329e28036",
+      "default_name": "10K",
+      "pins": ["1", "2"],
+      "aliases": ["res", "r"]
+    },
+    "capacitor": {
+      "device_uuid": "6218b81dbb2a4128a0c3a322ecf2103a",
+      "default_name": "100nF",
+      "pins": ["1", "2"],
+      "aliases": ["cap", "c"]
+    },
+    "inductor": {
+      "device_uuid": "3bd558d1912748b5a03ceb3dda55a550",
+      "default_name": "10uH",
+      "pins": ["1", "2"],
+      "aliases": ["l"]
+    },
+    "led": {
+      "device_uuid": "358d168dffbb42558f88d14ca108e6bd",
+      "default_name": "",
+      "pins": ["1", "2"],
+      "aliases": ["diode_led", "indicator_led"]
+    },
+    "switch_2pin": {
+      "device_uuid": "605a9e38058e4605a15f890ecca52ce8",
+      "default_name": "",
+      "pins": ["1", "2"],
+      "aliases": ["switch", "switch_4pin", "button", "key"]
+    },
+    "ldo_ams1117": {
+      "device_uuid": "0936eb522e1d499b9c9e48279c799800",
+      "default_name": "AMS1117",
+      "pins": ["1", "2", "3", "4"]
+    },
+    "oled_0p96_4p": {
+      "device_uuid": "e3d6ca40691a46cd9260fd2f07bf2624",
+      "default_name": "OLED",
+      "pins": ["1", "2", "3", "4"],
+      "pin_descriptions": {
+        "1": "GND",
+        "2": "VCC (3.3V/5V depending on module)",
+        "3": "SCL (I2C clock)",
+        "4": "SDA (I2C data)"
+      }
+    },
+    "seven_segment_1digit": {
+      "device_uuid": "e57a51103aa544aa86e3f67b378c7c4c",
+      "default_name": "",
+      "pins": ["A", "B", "C", "D", "E", "F", "G", "DP", "G1", "G2"]
+    },
+    "mcu_stm32f103c8t6": {
+      "device_uuid": "7da1c876b7194287a14c6b17da01c05a",
+      "default_name": "STM32F103C8T6",
+      "pins": ["1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","44","45","46","47","48"],
+      "pin_descriptions": {
+        "1": "VBAT",
+        "7": "NRST",
+        "8": "VSSA (analog ground)",
+        "9": "VDDA (analog supply)",
+        "18": "PB0 (GPIO/TIM3_CH3)",
+        "23": "VSS_1 (digital ground)",
+        "24": "VDD_1 (digital supply)",
+        "35": "VSS_2 (digital ground)",
+        "36": "VDD_2 (digital supply)",
+        "42": "PB6 (GPIO/I2C1_SCL)",
+        "43": "PB7 (GPIO/I2C1_SDA)",
+        "47": "VSS_3 (digital ground)",
+        "48": "VDD_3 (digital supply)",
+        "2": "PC13",
+        "3": "PC14",
+        "4": "PC15",
+        "5": "PD0",
+        "6": "PD1",
+        "10": "PA0",
+        "11": "PA1",
+        "12": "PA2",
+        "13": "PA3",
+        "14": "PA4",
+        "15": "PA5",
+        "16": "PA6",
+        "17": "PA7"
+      }
+    },
+    "bjt_npn": {
+      "device_uuid": "7edf2404df3b438989702ac64a7732ba",
+      "default_name": "",
+      "pins": ["B", "C", "E"],
+      "pin_descriptions": {
+        "1": "Base (control input)",
+        "2": "Collector (current path)",
+        "3": "Emitter (reference/output return)",
+        "B": "Base",
+        "C": "Collector",
+        "E": "Emitter"
+      }
+    },
+    "bjt_pnp": {
+      "device_uuid": "798322acd0914b8bb9c7d53b97a8fc5b",
+      "default_name": "",
+      "pins": ["B", "C", "E"],
+      "pin_descriptions": {
+        "1": "Base (alias)",
+        "2": "Collector (alias)",
+        "3": "Emitter (alias)",
+        "B": "Base",
+        "C": "Collector",
+        "E": "Emitter"
+      }
+    },
+    "mos_n": {
+      "device_uuid": "5f609735053b423a977adb7a31350f92",
+      "default_name": "",
+      "pins": ["G", "D", "S"],
+      "pin_descriptions": {
+        "1": "Gate (control input)",
+        "2": "Drain (load side)",
+        "3": "Source (reference side)",
+        "G": "Gate",
+        "D": "Drain",
+        "S": "Source"
+      }
+    },
+    "mos_p": {
+      "device_uuid": "1c2289309bb54837997418402038821a",
+      "default_name": "",
+      "pins": ["G", "D", "S"],
+      "pin_descriptions": {
+        "1": "Gate (control input)",
+        "2": "Drain (load side)",
+        "3": "Source (reference side)",
+        "G": "Gate",
+        "D": "Drain",
+        "S": "Source"
+      }
+    },
+    "power_vcc": {
+      "device_uuid": "2d59794e141340b0a0b29863b0d99c84",
+      "default_name": "VCC",
+      "pins": ["1"],
+      "aliases": ["vcc", "power"]
+    },
+    "power_gnd": {
+      "device_uuid": "9f10b366e7ae4374a85535f529c00bb6",
+      "default_name": "GND",
+      "pins": ["1"],
+      "aliases": ["gnd", "ground"]
+    },
+    "connector_1p": {
+      "device_uuid": "76d1bfd5ae7e4022945a692c61d1bbf7",
+      "default_name": "",
+      "pins": ["1"],
+      "aliases": ["header_1x1", "conn_1p", "testpoint", "io_pin"]
+    }
+  },
+  "placeholder_type": "connector_1p"
+}

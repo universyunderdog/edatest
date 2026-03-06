@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "summary": {
+    "components": 9,
+    "nets": 8,
+    "error_count": 0,
+    "warning_count": 0
+  }
+}

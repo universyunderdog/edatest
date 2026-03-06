@@ -1,0 +1,29 @@
+{
+  "project_title": "Schematic1-Auto",
+  "sheet_name": "P1",
+  "components": [
+    {
+      "device_uuid": "749c80bdc78545a18163c01329e28036",
+      "x": 500,
+      "y": 500,
+      "designator": "R1",
+      "name": "={Value}"
+    },
+    {
+      "device_uuid": "358d168dffbb42558f88d14ca108e6bd",
+      "x": 500,
+      "y": 500,
+      "designator": "LED1",
+      "name": ""
+    }
+  ],
+  "nets": [
+    {
+      "name": "SIG1",
+      "connections": [
+        {"component": "R1", "pin": "2"},
+        {"component": "LED1", "pin": "2"}
+      ]
+    }
+  ]
+}

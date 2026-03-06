@@ -1,0 +1,397 @@
+{
+  "requirement": "设计一个单片机电路：GPIO驱动LED放大电路，同时连接一个0.96寸4针I2C OLED。",
+  "title": "Auto-Planned-Schematic",
+  "blocks": [
+    "mcu-core",
+    "oled-i2c",
+    "gpio-led-amplifier"
+  ],
+  "components": [
+    {
+      "ref": "VCC1",
+      "type": "power_vcc",
+      "device_uuid": "2d59794e141340b0a0b29863b0d99c84",
+      "name": "VCC",
+      "resolved": true,
+      "source_type": "power_vcc",
+      "role": "power_rail",
+      "requested_value": "VCC",
+      "catalog_pins": [
+        "1"
+      ],
+      "catalog_pin_descriptions": {},
+      "resolution": {
+        "source": "local_catalog",
+        "match_mode": "exact"
+      }
+    },
+    {
+      "ref": "GND1",
+      "type": "power_gnd",
+      "device_uuid": "9f10b366e7ae4374a85535f529c00bb6",
+      "name": "GND",
+      "resolved": true,
+      "source_type": "power_gnd",
+      "role": "power_rail",
+      "requested_value": "GND",
+      "catalog_pins": [
+        "1"
+      ],
+      "catalog_pin_descriptions": {},
+      "resolution": {
+        "source": "local_catalog",
+        "match_mode": "exact"
+      }
+    },
+    {
+      "ref": "U1",
+      "type": "mcu_stm32f103c8t6",
+      "device_uuid": "7da1c876b7194287a14c6b17da01c05a",
+      "name": "STM32F103C8T6",
+      "resolved": true,
+      "source_type": "mcu_stm32f103c8t6",
+      "role": "mcu",
+      "requested_value": "STM32F103C8T6",
+      "catalog_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48"
+      ],
+      "catalog_pin_descriptions": {
+        "1": "VBAT",
+        "7": "NRST",
+        "8": "VSSA (analog ground)",
+        "9": "VDDA (analog supply)",
+        "18": "PB0 (GPIO/TIM3_CH3)",
+        "23": "VSS_1 (digital ground)",
+        "24": "VDD_1 (digital supply)",
+        "35": "VSS_2 (digital ground)",
+        "36": "VDD_2 (digital supply)",
+        "42": "PB6 (GPIO/I2C1_SCL)",
+        "43": "PB7 (GPIO/I2C1_SDA)",
+        "47": "VSS_3 (digital ground)",
+        "48": "VDD_3 (digital supply)",
+        "2": "PC13",
+        "3": "PC14",
+        "4": "PC15",
+        "5": "PD0",
+        "6": "PD1",
+        "10": "PA0",
+        "11": "PA1",
+        "12": "PA2",
+        "13": "PA3",
+        "14": "PA4",
+        "15": "PA5",
+        "16": "PA6",
+        "17": "PA7"
+      },
+      "resolution": {
+        "source": "local_catalog",
+        "match_mode": "exact"
+      }
+    },
+    {
+      "ref": "OLED1",
+      "type": "oled_0p96_4p",
+      "device_uuid": "e3d6ca40691a46cd9260fd2f07bf2624",
+      "name": "OLED",
+      "resolved": true,
+      "source_type": "oled_0p96_4p",
+      "role": "display_oled",
+      "requested_value": "OLED",
+      "catalog_pins": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "catalog_pin_descriptions": {
+        "1": "GND",
+        "2": "VCC (3.3V/5V depending on module)",
+        "3": "SCL (I2C clock)",
+        "4": "SDA (I2C data)"
+      },
+      "resolution": {
+        "source": "local_catalog",
+        "match_mode": "exact"
+      }
+    },
+    {
+      "ref": "Q1",
+      "type": "bjt_npn",
+      "device_uuid": "7edf2404df3b438989702ac64a7732ba",
+      "name": "",
+      "resolved": true,
+      "source_type": "bjt_npn",
+      "role": "led_driver",
+      "requested_value": "",
+      "catalog_pins": [
+        "B",
+        "C",
+        "E"
+      ],
+      "catalog_pin_descriptions": {
+        "1": "Base (control input)",
+        "2": "Collector (current path)",
+        "3": "Emitter (reference/output return)",
+        "B": "Base",
+        "C": "Collector",
+        "E": "Emitter"
+      },
+      "resolution": {
+        "source": "local_catalog",
+        "match_mode": "exact"
+      }
+    },
+    {
+      "ref": "R_BASE",
+      "type": "resistor",
+      "device_uuid": "749c80bdc78545a18163c01329e28036",
+      "name": "4.7K",
+      "resolved": true,
+      "source_type": "resistor",
+      "role": "base_limit",
+      "requested_value": "4.7K",
+      "catalog_pins": [
+        "1",
+        "2"
+      ],
+      "catalog_pin_descriptions": {},
+      "resolution": {
+        "source": "local_catalog",
+        "match_mode": "exact"
+      }
+    },
+    {
+      "ref": "R_BLEED",
+      "type": "resistor",
+      "device_uuid": "749c80bdc78545a18163c01329e28036",
+      "name": "100K",
+      "resolved": true,
+      "source_type": "resistor",
+      "role": "base_pulldown",
+      "requested_value": "100K",
+      "catalog_pins": [
+        "1",
+        "2"
+      ],
+      "catalog_pin_descriptions": {},
+      "resolution": {
+        "source": "local_catalog",
+        "match_mode": "exact"
+      }
+    },
+    {
+      "ref": "R_LED",
+      "type": "resistor",
+      "device_uuid": "749c80bdc78545a18163c01329e28036",
+      "name": "240R",
+      "resolved": true,
+      "source_type": "resistor",
+      "role": "led_limit",
+      "requested_value": "240R",
+      "catalog_pins": [
+        "1",
+        "2"
+      ],
+      "catalog_pin_descriptions": {},
+      "resolution": {
+        "source": "local_catalog",
+        "match_mode": "exact"
+      }
+    },
+    {
+      "ref": "LED_PWR",
+      "type": "led",
+      "device_uuid": "358d168dffbb42558f88d14ca108e6bd",
+      "name": "",
+      "resolved": true,
+      "source_type": "led",
+      "role": "power_led",
+      "requested_value": "",
+      "catalog_pins": [
+        "1",
+        "2"
+      ],
+      "catalog_pin_descriptions": {},
+      "resolution": {
+        "source": "local_catalog",
+        "match_mode": "exact"
+      }
+    }
+  ],
+  "nets": [
+    {
+      "name": "VCC",
+      "connections": [
+        {
+          "ref": "VCC1",
+          "pin": "1"
+        },
+        {
+          "ref": "OLED1",
+          "pin": "2"
+        },
+        {
+          "ref": "R_LED",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "GND",
+      "connections": [
+        {
+          "ref": "GND1",
+          "pin": "1"
+        },
+        {
+          "ref": "OLED1",
+          "pin": "1"
+        },
+        {
+          "ref": "Q1",
+          "pin": "E"
+        },
+        {
+          "ref": "R_BLEED",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "I2C_SCL",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "42"
+        },
+        {
+          "ref": "OLED1",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "name": "I2C_SDA",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "43"
+        },
+        {
+          "ref": "OLED1",
+          "pin": "4"
+        }
+      ]
+    },
+    {
+      "name": "GPIO_LED",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "18"
+        },
+        {
+          "ref": "R_BASE",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "N_BASE",
+      "connections": [
+        {
+          "ref": "R_BASE",
+          "pin": "2"
+        },
+        {
+          "ref": "Q1",
+          "pin": "B"
+        },
+        {
+          "ref": "R_BLEED",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "N_LED_DRV",
+      "connections": [
+        {
+          "ref": "R_LED",
+          "pin": "2"
+        },
+        {
+          "ref": "LED_PWR",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "N_COLLECTOR",
+      "connections": [
+        {
+          "ref": "LED_PWR",
+          "pin": "1"
+        },
+        {
+          "ref": "Q1",
+          "pin": "C"
+        }
+      ]
+    }
+  ],
+  "unresolved": [],
+  "assumptions": [
+    "Deterministic rule parser used. No external LLM call.",
+    "MCU core is added. Peripheral nets must be explicitly requested.",
+    "Assumed OLED-4P pin map: 1=GND, 2=VCC, 3=SCL, 4=SDA.",
+    "LED driver uses NPN low-side switch; GPIO drives base through R_BASE."
+  ]
+}

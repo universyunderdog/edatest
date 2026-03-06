@@ -1,0 +1,640 @@
+{
+  "schematics": {
+    "b00d89e981c248b39da1ba88a77132aa": {
+      "name": "Auto-Planned-Schematic",
+      "sheets": [
+        {
+          "name": "P1",
+          "id": 1,
+          "uuid": "83cf92d31e724d4fbc3a5233c5426e2a"
+        }
+      ]
+    }
+  },
+  "pcbs": {},
+  "panels": {},
+  "symbols": {
+    "6ed6493fd6014e5a9c0af97eabd977a8": {
+      "source": "f2baecf085944dad81faf9a0fd6bfcea|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "Sheet-Symbol_A4",
+      "version": "1689648571",
+      "type": 20
+    },
+    "9b99bc923f80405483dd20662edf883c": {
+      "source": "337f98afd0264cae93d16cc3bf65754a|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "电阻",
+      "version": "1735194763",
+      "type": 2
+    },
+    "864700eaa21f40a39c11300ea59e9e74": {
+      "source": "c23be017b6634dc197de650ddc68ca1d|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"光电器件\",\"发光二极管\"]",
+      "title": "LED_R",
+      "version": "1652432126",
+      "type": 2
+    },
+    "bf5796ff4f694b42b0488520bbdc9973": {
+      "source": "c1b8b751a29345708c24bcef9a67e2b3|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "Power-VCC",
+      "version": "1659060554",
+      "type": 18
+    },
+    "ed34e4d8ac8c4268ab8e561c6c2bf4a5": {
+      "source": "542d01b8b25e4236a453d7437c3944df|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "Ground-GND",
+      "version": "1684225550",
+      "type": 18
+    },
+    "a3e775189fa242dda78820fe79072e22": {
+      "source": "44c11d0786014d6899536957a40c2b1a|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"连接器\",\"排针\"]",
+      "title": "PZ254V-11-01P",
+      "version": "1741163773",
+      "type": 2
+    },
+    "0f8f63c515524092ad6a6613a416fbc7": {
+      "source": "3e713d8cedaf4a829e10ee0ae904ac12|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "ARM Cortex-M3 32-bit MCU, 64 KB Flash, 20 KB Internal RAM, 37 IOs, 48-pin LQFP, -40 to 85 degC, Tray",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"单片机/微控制器\",\"单片机(MCU/MPU/SOC)\"]",
+      "title": "STM32F103C8T6",
+      "version": "1750141599",
+      "type": 2
+    },
+    "e7346ea48ceb42c18ccfe01552d481a5": {
+      "source": "26ad78704bac411cb5d6b13b13cb2742|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"三极管/MOS管/晶体管\",\"三极管(BJT)\"]",
+      "title": "NPN",
+      "version": "1669693701",
+      "type": 2
+    },
+    "c6485602a8c948f1a3e55ddf1e137404": {
+      "source": "31ee9208bbb748b5b5a0c22a618379c1|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"晶体管\",\"三极管(BJT)\"]",
+      "title": "PNP",
+      "version": "1653980066",
+      "type": 2
+    },
+    "c296137b38324816b19fb13d7edc25be": {
+      "source": "6d9003a8ad6d40859f8f0cf41000e775|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"晶体管\",\"场效应管(MOSFET)\"]",
+      "title": "N_MOS",
+      "version": "1654051003",
+      "type": 2
+    },
+    "1fbc6df56e744b3db6fca3900ea4674d": {
+      "source": "9efd8e56ba804afe99bfdfdb95cc4bad|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"晶体管\",\"场效应管(MOSFET)\"]",
+      "title": "P_MOS",
+      "version": "1654051277",
+      "type": 2
+    },
+    "d85743b8553b43f7bc81a9a535a2a62e": {
+      "source": "a410c56935ad46508e27155808979f94|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "0.96OLED模块_4P",
+      "version": "1670488733",
+      "type": 2
+    }
+  },
+  "footprints": {
+    "4e6387f3c50740c4aaee1b5cdf7f4e8e": {
+      "title": "R0603",
+      "source": "50b4943912284dab97752312e589e9e2|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1720420739",
+      "type": 4,
+      "desc": ";0603;-;1206;1608;0201;SMD;0805;---;2.2KR;R0603;R603;603;插件;Res2;0603R;ESD0603;0603-S;0603-R;LC-0603_R;RES0603;RES0603-SMD-2P;5101%;Res0603;ROHM Semiconductor",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"RES-SMD\"]"
+    },
+    "04a0545a2a4041e6b1eea9bea7115043": {
+      "title": "LED_0603",
+      "source": "78aca475123941b7aea1e11e170ac742|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670466657",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "4a24b669615441cb9febb073f7368270": {
+      "title": "HDR-TH_1P-P2.54-V-M",
+      "source": "6bf537dce1fa41748a07f7304c454e13|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1668681153",
+      "type": 4,
+      "desc": ";插件,P=2.54mm;直插,P=2.54mm;插件;-",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"HDR-TH\"]"
+    },
+    "466fc1bd9f1a4f41bf409d806284e7cc": {
+      "title": "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL",
+      "source": "db7d248fbf3949e6aaa163768e52acf8|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1750141405",
+      "type": 4,
+      "desc": "LQFP-48(7x7);TQFP-48(7x7);LQFP-48;QFP-48;-;TQFP-48;LFQFP-48(7x7);LQA48;SPQFP-48;LFQFP-48;LQFP-48(10x10);SQFP-48;QFP-48(7x7);LQFN-48;LQFP48;48-LQFP;LQFP-48_7x7x05P;LQFP-48-7*7*05P;/;LQFP;LQFP-48_7.0x7.0x0.5P;QFN-33;LQFP-44;LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL;LQ-48;LQFP48_L7.0-W7.0-P0.50-LS9.0;LQFP-48-BL(7x7);NV32F100;QFN-48;贴片MCU;LQFP-48_L7.0-W7.0-P0.50-LS90;LQFP-48_L7.0-W7.0-P0.50-LS9.0;SOP-48(7x7);QFP-48_L7.0-W7.0-P0.50-LS9.0;IB32F57L;TQFP-48_L7.0-W7.0-P0.50LS9.0-BL;FE2.1;LQFP_48_7X7;LQFP48L;LQFP48-7X7;IC-LQFP48;LQFP-48-L7.0-W7.0-P0.50-LS9.0-BL;LQFP-48A;LQFP48_M;LQFP-48_M;LC-LQFP-48_7x7x05P;F611C;Lqfp48;QFP48;LQFP-487X7;QFP-48-0.5-9*9;LQFP48L-48N;SMD-48P;LQFP48-7X7MM;LQFP-48-0.5;LQFP_48P_7X7;LQFP-48-7X7;LQFP48-7*7;PQFP-48;LQFP48_7×7;QFP48-0.5;QPF-48;LQFP-48_7*7-P0.5;LQFP48-0.5-7X7MM;LQFP-48_7.0x7.0x0.5;LQFP-48_7X7;UFQFPN-48(7x7);IC-LQFP-48(7X7)-BA;LQFP-48_7X7X05P;LQFP48_7X7;lqfp-48_l7.0-w7.0-p0.50-ls9.0-bl;LQFP-48N;LQFP-48-EP(7x7);LQFP-48_EP(7x7);LQFP-48L;HWQFN-48(7x7);LQFP-48_L7.0X7.0XP0.50;LQFP-48_7*7;LFQFP-80(12x12);LQFP487X7_N;LQFP489X9;LQFP487X7;LPFP-48;LQFP48_7X9;LQFP-48N-7X7;QFP48_7X7X0.5P;SOT-313-3;LQFP(PT)-48;LQFP48（9mm*9mm）;LQFP-48_7x7;LQFP48-7_7;LQFP-48(7X7);QFP48_7X7;LQFP-48_7.0X7.0X0.5P;LQFP48(7x7);LQFP48_0.5mm;LQFP487X7_0.5;TQFP(PFB)-48;LQFP48-7*7-0.5;LQFP48_7X7mm;LQFP-48_7X7mm;48 LQFP-A;LQFP-48(7x7mm);LQFP-48_7X7Xmm;SOT-313-2",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"LQFP-48\"]"
+    },
+    "562316d60c274621969a70e9010d7e6e": {
+      "title": "S8050_SOT-23",
+      "source": "e5f991e359ef4117a792231e66df182b|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670469930",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "34b22143db9b4c57a21a269a9065d586": {
+      "title": "S8550P_SOT",
+      "source": "2885a27408a74d29896d54baa1507418|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670470669",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "979116e6660641d2bcc006c6de01845e": {
+      "title": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "source": "bdad16194d454cb292a50525f39c3ffd|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1651211575",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"SOT-23-3\"]"
+    },
+    "c9e04d1378c740e6a7723e5cb615798c": {
+      "title": "AO3401A_SOT-23-3",
+      "source": "69e5e1972b49471f803fa0849368e119|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670471650",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]"
+    },
+    "fb1da6427764420a853ee7ca28c01cd2": {
+      "title": "0.96OLED_4P",
+      "source": "34a081b11f2e41fdbe08fe0d6621d1f4|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1640250982",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"0.96OLED\"]"
+    }
+  },
+  "devices": {
+    "ca9bbaea2c514e8590dff75abae6f0e7": {
+      "title": "Sheet-Symbol_A4",
+      "attributes": {
+        "Symbol": "6ed6493fd6014e5a9c0af97eabd977a8",
+        "@Page Name": "",
+        "@Create Date": "",
+        "@Page Count": "",
+        "@Page No": "",
+        "@Project Name": "",
+        "@Schematic Name": "",
+        "@Update Date": "",
+        "Company": "嘉立创EDA",
+        "Device": "",
+        "Drawed": "",
+        "Page Size": "A4",
+        "Part Number": "",
+        "Reviewed": "",
+        "Version": "V1.0",
+        "Footprint": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "4b872d674c0b4b0e8ede0a73cf1a0316|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1664282381",
+      "custom_tags": "[\"特殊器件\",\"图纸\"]"
+    },
+    "749c80bdc78545a18163c01329e28036": {
+      "title": "Res_0603",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "R?",
+        "Supplier Footprint": "0603",
+        "Symbol": "9b99bc923f80405483dd20662edf883c",
+        "Footprint": "4e6387f3c50740c4aaee1b5cdf7f4e8e",
+        "3D Model": "fc143cca1e79419f9cd78b61e9279f08",
+        "3D Model Title": "R0603",
+        "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+        "Value": "10K",
+        "Name": "={Value}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "f61af53b8d604d888b6dd9daa1a301b0|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1653975500",
+      "custom_tags": "[\"电阻\",\"贴片电阻\"]"
+    },
+    "358d168dffbb42558f88d14ca108e6bd": {
+      "title": "LED_0603-R",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "LED?",
+        "Supplier Footprint": "0603",
+        "Symbol": "864700eaa21f40a39c11300ea59e9e74",
+        "Footprint": "04a0545a2a4041e6b1eea9bea7115043",
+        "3D Model": "dd8257b0d61a4cd7b68939a056e08095",
+        "3D Model Title": "LED-0603_R",
+        "3D Model Transform": "58.72,29.4,22.03,0,0,0,0,0,0",
+        "Name": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "2d606df000804394b878b41181f318c1|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1701866084",
+      "custom_tags": "[\"光电器件\",\"发光二极管\"]"
+    },
+    "2d59794e141340b0a0b29863b0d99c84": {
+      "title": "Power-VCC",
+      "attributes": {
+        "Symbol": "bf5796ff4f694b42b0488520bbdc9973",
+        "Global Net Name": "VCC",
+        "Footprint": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "b381658129d94456b54f23250ef5a375|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1659060554",
+      "custom_tags": "[]"
+    },
+    "9f10b366e7ae4374a85535f529c00bb6": {
+      "title": "Ground-GND",
+      "attributes": {
+        "Global Net Name": "GND",
+        "Name": "GND",
+        "Symbol": "ed34e4d8ac8c4268ab8e561c6c2bf4a5",
+        "3D Model": "",
+        "3D Model Title": "",
+        "3D Model Transform": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "9a64ac5790a940f7ae40fc736dc6faff|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1684225550",
+      "custom_tags": "[]"
+    },
+    "76d1bfd5ae7e4022945a692c61d1bbf7": {
+      "title": "PZ254V-11-01P",
+      "attributes": {
+        "LCSC Part Name": "1x1P 间距:2.54mm 方针 直插",
+        "Supplier Part": "C492400",
+        "Manufacturer": "XFCN(兴飞)",
+        "Manufacturer Part": "PZ254V-11-01P",
+        "Supplier Footprint": "插件,P=2.54mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/PZ254V-11-01P/502956.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "a3e775189fa242dda78820fe79072e22",
+        "Designator": "H?",
+        "Footprint": "4a24b669615441cb9febb073f7368270",
+        "3D Model": "efa57846279b44bfa0a28253a2c74e33",
+        "3D Model Title": "HDR2.54-M-LI-1X1P",
+        "3D Model Transform": "100,100,0,0,0,0,0,0,-118.11",
+        "Pin Structure": "1x1P",
+        "Pitch": "2.54mm",
+        "Row Spacing": "-",
+        "Circluar Pins/Square Pins": "方针",
+        "Mounting Type": "直插",
+        "Number of Rows": "单排",
+        "Number of Pins": "1P",
+        "Current Rating": "-",
+        "Voltage Rating (Max)": "-",
+        "Length of Mating Pin": "6mm",
+        "Insulation Height": "2.5mm",
+        "Length of End Connection Pin": "3mm",
+        "Contact Material": "黄铜",
+        "Contact Plating": "-",
+        "Operating Temperature": "-40℃~+105℃",
+        "Color": "黑色",
+        "Name": "={Manufacturer Part}",
+        "Description": "插针结构:1x1P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:1P;额定电流:-;额定电压:-;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:-;工作温度:-40℃~+105℃;颜色:黑色;"
+      },
+      "description": "插针结构:1x1P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:1P;额定电流:-;额定电压:-;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:-;工作温度:-40℃~+105℃;颜色:黑色;",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20240304/63E79C95581358F49C5CD1A26A6E9A5B.jpg"
+      ],
+      "source": "f7e80b378da141e4a813ec091a6a6f22|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1654805125",
+      "custom_tags": "[\"连接器\",\"排针\"]"
+    },
+    "7da1c876b7194287a14c6b17da01c05a": {
+      "title": "STM32F103C8T6",
+      "attributes": {
+        "LCSC Part Name": "主流增强型ARM Cortex-M3 MCU，具有64 KB Flash、72 MHz CPU、电机控制、USB和CAN",
+        "Supplier Part": "C8734",
+        "Manufacturer": "ST(意法半导体)",
+        "Manufacturer Part": "STM32F103C8T6",
+        "Supplier Footprint": "LQFP-48(7x7)",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/STM32F103C8T6/9243.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "0f8f63c515524092ad6a6613a416fbc7",
+        "Designator": "U?",
+        "Footprint": "466fc1bd9f1a4f41bf409d806284e7cc",
+        "3D Model": "093be70396ff421eb2cdb946d5311efc",
+        "3D Model Title": "LQFP-48_L7.0-W7.0-H1.4-LS9.0-P0.50",
+        "3D Model Transform": "354.331,354.331,0,0,0,0,0,0,0",
+        "CPU Core": "ARM-M3",
+        "CPU Maximum Speed": "72MHz",
+        "Program Storage Size": "64KB",
+        "Program Memory Type": "FLASH",
+        "Number of I/O": "37",
+        "ADC (Bit)": "12bit",
+        "Voltage - Supply": "2V~3.6V",
+        "Applications": "-",
+        "Name": "={Manufacturer Part}",
+        "Description": "CPU内核:ARM-M3;CPU最大主频:72MHz;应用领域:-;"
+      },
+      "description": "CPU内核:ARM-M3;CPU最大主频:72MHz;应用领域:-;",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20221228/D3008A398FA06367EA3460DD1D7FAEF0.jpg"
+      ],
+      "source": "accfc2f6010745268febab2459577079|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1658435055",
+      "custom_tags": "[\"单片机/微控制器\",\"单片机(MCU/MPU/SOC)\"]"
+    },
+    "7edf2404df3b438989702ac64a7732ba": {
+      "title": "S8050_SOT_NPN",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "Q?",
+        "Supplier Footprint": "SOT-23",
+        "Symbol": "e7346ea48ceb42c18ccfe01552d481a5",
+        "Footprint": "562316d60c274621969a70e9010d7e6e",
+        "3D Model": "c62791f0466c4ae2a892c056b845b0ca",
+        "3D Model Title": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+        "3D Model Transform": "98.6,114.12,41.29,180,0,0,0,0,-3",
+        "Name": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "eed7fb8cc9f9408d8af789dde927a9da|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670470143",
+      "custom_tags": "[\"晶体管\",\"三极管(BJT)\"]"
+    },
+    "798322acd0914b8bb9c7d53b97a8fc5b": {
+      "title": "S8550_SOT_PNP",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "Q?",
+        "Supplier Footprint": "SOT-23",
+        "Symbol": "c6485602a8c948f1a3e55ddf1e137404",
+        "Footprint": "34b22143db9b4c57a21a269a9065d586",
+        "3D Model": "9c0df02d6f3e44e889da37f3e5bf5496",
+        "3D Model Title": "SOT-23-3_L2.9-W1.4-P1.90-LS2.5-BR",
+        "3D Model Transform": "98.43,114.17,37.91,0,0,0,0,0,0",
+        "Name": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "895ab773359e4495bae9e53bf2bee89f|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670470771",
+      "custom_tags": "[\"晶体管\",\"三极管(BJT)\"]"
+    },
+    "5f609735053b423a977adb7a31350f92": {
+      "title": "AO3400A_N",
+      "attributes": {
+        "Supplier Footprint": "SOT-23",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "c296137b38324816b19fb13d7edc25be",
+        "Designator": "Q?",
+        "Footprint": "979116e6660641d2bcc006c6de01845e",
+        "3D Model": "c62791f0466c4ae2a892c056b845b0ca",
+        "3D Model Title": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+        "3D Model Transform": "98.425,114.173,0,180,0,0,0.0005,-0.0005,0",
+        "Supplier Part": "C700953",
+        "Description": "类型:N沟道;漏源电压(Vdss):30V;连续漏极电流(Id):5.2A;功率(Pd):1W;导通电阻(RDS(on)@Vgs,Id):35mΩ@10V,5A;阈值电压(Vgs(th)@Id):1.5V@250μA;"
+      },
+      "description": "类型:N沟道;漏源电压(Vdss):30V;连续漏极电流(Id):5.2A;功率(Pd):1W;导通电阻(RDS(on)@Vgs,Id):35mΩ@10V,5A;阈值电压(Vgs(th)@Id):1.5V@250μA;",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "84f69a83e2c34d168d19d16f0d252938|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1654051130",
+      "custom_tags": "[\"晶体管\",\"场效应管(MOSFET)\"]"
+    },
+    "1c2289309bb54837997418402038821a": {
+      "title": "AO3401A_P",
+      "attributes": {
+        "Supplier Footprint": "SOT-23-3L",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "1fbc6df56e744b3db6fca3900ea4674d",
+        "Designator": "Q?",
+        "Footprint": "c9e04d1378c740e6a7723e5cb615798c",
+        "3D Model": "c62791f0466c4ae2a892c056b845b0ca",
+        "3D Model Title": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+        "3D Model Transform": "98.6,114.12,41.29,180,0,0,0,0,0",
+        "Supplier Part": "C15127",
+        "Name": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "96dbfcb23d59420482fe6fc2a046d110|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670471840",
+      "custom_tags": "[]"
+    },
+    "e3d6ca40691a46cd9260fd2f07bf2624": {
+      "title": "0.96OLED模块_4P",
+      "attributes": {
+        "Convert to PCB": "yes",
+        "Add into BOM": "yes",
+        "Designator": "OLED?",
+        "Name": "",
+        "Symbol": "d85743b8553b43f7bc81a9a535a2a62e",
+        "Footprint": "fb1da6427764420a853ee7ca28c01cd2",
+        "Supplier Footprint": "插件",
+        "3D Model": "79c000fdb68d45a296c2e9bedf4f9055",
+        "3D Model Title": "0.96OLED_4P",
+        "3D Model Transform": "1393.69792,1318.895,0,0,0,0,0,-560.079,-137.795",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "53f6654482a443899c0bb38e99472c81|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1670494740",
+      "custom_tags": "[]"
+    }
+  },
+  "boards": {},
+  "config": {
+    "title": "Auto-Planned-Schematic",
+    "cbbProject": false,
+    "defaultSheet": "",
+    "editorVersion": "2.0.30.0bf95a9f.56a808"
+  }
+}

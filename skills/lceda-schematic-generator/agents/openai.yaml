@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lceda Schematic Generator"
+  short_description: "Build editable Lceda schematics from requirement text."
+  default_prompt: "Create an editable Lceda schematic project from a circuit requirement, validate connectivity, and output import-ready files."
